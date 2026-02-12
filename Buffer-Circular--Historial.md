@@ -4,7 +4,7 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 --------------------------------------------------
 # ¿Qué es?
 
-- Es un arreglo de tamaño fijo que se reutiliza de forma circular usando el operador módulo %.
+- Es un arreglo de tamaño fijo [0,9] que se reutiliza de forma circular usando el operador módulo %.
 
 
 -Internamente se maneja algo como:
@@ -17,4 +17,4 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 - Cada vez que se agrega un nuevo comando:
 <img width="605" height="65" alt="image" src="https://github.com/user-attachments/assets/739fc3c1-065d-4b35-a59a-575065a93559" />
 
-- Se termina sobre escribiendo desde [0,9] 
+- El historial está implementado como un buffer circular donde history_index avanza usando el operador módulo %, permitiendo reutilizar el arreglo sin crecimiento dinámico. Cuando el buffer se llena, los comandos más antiguos son sobrescritos automáticamente.

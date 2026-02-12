@@ -29,7 +29,8 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 -----------------------------------------------
 # Como Nos Aseguramos Que Sea 10?
 <img width="263" height="38" alt="image" src="https://github.com/user-attachments/assets/1a81efc5-0f0d-4e33-b16d-cbb2094c0097" />
---------------------------------------------------------------------
+--------------------------------------------------
+
 
 
 # El loop

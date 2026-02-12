@@ -1,5 +1,5 @@
 
-##  Documentación
+Documentación
 
 - ► [Arquitectura del Sistema](Arquitectura-del-Sistema)
 - ► [Estructura de Carpetas](Estructura-de-Carpetas)

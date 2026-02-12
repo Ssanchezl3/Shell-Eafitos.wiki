@@ -18,3 +18,11 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 <img width="605" height="65" alt="image" src="https://github.com/user-attachments/assets/739fc3c1-065d-4b35-a59a-575065a93559" />
 
 - History_index avanza usando el operador módulo %, permitiendo reutilizar el arreglo sin crecimiento dinámico. Cuando el buffer se llena, los comandos más antiguos son sobrescritos automáticamente.
+--------------------------------------------------
+
+
+-Un buffer es un espacio de memoria temporal que se utiliza para almacenar datos mientras se procesan o se transfieren de un lugar a otro.
+
+- En otras palabras:
+
+- Es una zona intermedia donde se guardan datos momentáneamente. Una caja por decir o contenedor.

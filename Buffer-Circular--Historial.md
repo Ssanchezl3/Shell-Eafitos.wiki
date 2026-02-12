@@ -17,4 +17,4 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 - Cada vez que se agrega un nuevo comando:
 <img width="605" height="65" alt="image" src="https://github.com/user-attachments/assets/739fc3c1-065d-4b35-a59a-575065a93559" />
 
-- El historial está implementado como un buffer circular donde history_index avanza usando el operador módulo %, permitiendo reutilizar el arreglo sin crecimiento dinámico. Cuando el buffer se llena, los comandos más antiguos son sobrescritos automáticamente.
+- History_index avanza usando el operador módulo %, permitiendo reutilizar el arreglo sin crecimiento dinámico. Cuando el buffer se llena, los comandos más antiguos son sobrescritos automáticamente.

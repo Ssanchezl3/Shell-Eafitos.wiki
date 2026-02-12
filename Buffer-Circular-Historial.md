@@ -9,8 +9,8 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 - #define HISTORY_SIZE 10
 -Internamente se maneja algo como:
 
-char *history[HISTORY_SIZE];
-int history_index = 0;
+- char *history[HISTORY_SIZE];
+ - int history_index = 0;
 --------------------------------------------------
 # ¿Cómo funciona?
 - Cada vez que se agrega un nuevo comando:

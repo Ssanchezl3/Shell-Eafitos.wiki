@@ -26,3 +26,6 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 - En otras palabras:
 
 - Es una zona intermedia donde se guardan datos momentáneamente. Una caja por decir o contenedor.
+-----------------------------------------------
+# Como Nos Aseguramos Que Sea 10?
+<img width="263" height="38" alt="image" src="https://github.com/user-attachments/assets/1a81efc5-0f0d-4e33-b16d-cbb2094c0097" />

@@ -1,4 +1,6 @@
 Eafitos cuenta con una estructura organizada y modular, separando responsabilidades en carpetas específicas para mantener claridad, escalabilidad y mantenimiento sencillo.
+
+
 Util/
 └── SistemaOperativo/
     ├── docs/

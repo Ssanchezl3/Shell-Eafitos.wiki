@@ -10,6 +10,8 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 -Internamente se maneja algo como:
 
 <img width="350" height="96" alt="image" src="https://github.com/user-attachments/assets/883a7933-8611-4446-88a2-db734d29136d" />
+
+
 --------------------------------------------------
 # ¿Cómo funciona?
 - Cada vez que se agrega un nuevo comando:

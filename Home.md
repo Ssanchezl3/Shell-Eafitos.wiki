@@ -41,8 +41,15 @@ Internamente en C, esto se maneja mediante un arreglo de cadenas (`char **args`)
 
 
 ## 🛠️ Estructura del Proyecto
-- `/src`: Código fuente del proyecto (`main.c` contiene el loop principal).
-- `Makefile`: Script para automatizar la compilación.
+
+
+
+-  [Arquitectura del Sistema](Arquitectura-del-Sistema)
+- [Estructura de Carpetas](Estructura-de-Carpetas)
+- [Comandos Implementados](Comandos-Implementados)
+- [Buffer Circular - Historial](Buffer-Circular-Historial)
+- [Guía de Compilación](Guia-de-Compilacion)
+
 
 ## ⚡ Cómo compilar y ejecutar
 1. **Compilar**: Ejecuta `make` en la terminal.

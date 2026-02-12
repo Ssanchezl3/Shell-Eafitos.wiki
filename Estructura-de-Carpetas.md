@@ -1,19 +1,7 @@
 Eafitos cuenta con una estructura organizada y modular, separando responsabilidades en carpetas específicas para mantener claridad, escalabilidad y mantenimiento sencillo.
 
+<img width="229" height="650" alt="image" src="https://github.com/user-attachments/assets/defdb90d-ab42-4319-9fe6-ff415ce1802d" />
 
-Util/
-└── SistemaOperativo/
-    ├── docs/
-    ├── include/
-    ├── scripts/
-    ├── src/
-    │   ├── commands/
-    │   ├── core/
-    │   └── utils/
-    ├── tests/
-    ├── Makefile
-    ├── README.md
-    └── ...
 --------------------------
 docs/
 

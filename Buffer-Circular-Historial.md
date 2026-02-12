@@ -6,11 +6,10 @@ El historial de Eafitos está implementado como un buffer circular (también lla
 
 - Es un arreglo de tamaño fijo que se reutiliza de forma circular usando el operador módulo %.
 
-- #define HISTORY_SIZE 10
+
 -Internamente se maneja algo como:
 
-- char *history[HISTORY_SIZE];
- - int history_index = 0;
+<img width="350" height="96" alt="image" src="https://github.com/user-attachments/assets/883a7933-8611-4446-88a2-db734d29136d" />
 --------------------------------------------------
 # ¿Cómo funciona?
 - Cada vez que se agrega un nuevo comando:
